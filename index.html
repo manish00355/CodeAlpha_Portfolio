@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Manish Kumar • Portfolio</title>
+    <meta name="description" content="Portfolio of Manish Kumar showcasing skills, projects, resume, and contact information." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+    <header class="site-header" id="top">
+      <nav class="nav">
+        <a href="#top" class="logo" aria-label="Go to top">MK</a>
+        <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+        </button>
+        <ul class="nav__links">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#resume">Resume</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="container grid grid--2">
+          <div class="hero__content reveal-up">
+            <h1 id="hero-title" class="hero__title">Hi, I'm <span>Manish Kumar</span></h1>
+            <p class="hero__subtitle">Frontend Developer • UI/UX Enthusiast • Problem Solver</p>
+            <p class="hero__text">
+              I build clean, accessible, and high-performing web experiences.
+            </p>
+            <div class="hero__cta">
+              <a href="#projects" class="btn btn--primary">View Projects</a>
+              <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+            </div>
+          </div>
+          <div class="hero__visual reveal-up" aria-hidden="true">
+            <div class="hero__planet">
+              <div class="planet__core"></div>
+              <div class="planet__ring planet__ring--one"></div>
+              <div class="planet__ring planet__ring--two"></div>
+              <div class="planet__glow"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container">
+          <h2 id="about-title" class="section__title reveal-up">About</h2>
+          <p class="section__text reveal-up">
+            I'm a passionate developer focused on crafting delightful, performant interfaces. I enjoy translating ideas into polished, user-centered products using modern web technologies.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--alt" aria-labelledby="skills-title">
+        <div class="container">
+          <h2 id="skills-title" class="section__title reveal-up">Skills</h2>
+          <ul class="skills reveal-up">
+            <li class="chip">HTML5</li>
+            <li class="chip">CSS3 / Sass</li>
+            <li class="chip">JavaScript (ES6+)</li>
+            <li class="chip">React</li>
+            <li class="chip">Responsive Design</li>
+            <li class="chip">Git & GitHub</li>
+            <li class="chip">Accessibility (a11y)</li>
+            <li class="chip">Figma</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section__head">
+            <h2 id="projects-title" class="section__title reveal-up">Projects</h2>
+            <p class="section__text reveal-up">A selection of recent work.</p>
+          </div>
+
+          <div class="filters reveal-up" role="tablist" aria-label="Filter projects">
+            <button class="filter is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="filter" role="tab" aria-selected="false" data-filter="ui">UI</button>
+            <button class="filter" role="tab" aria-selected="false" data-filter="webapp">WebApp</button>
+            <button class="filter" role="tab" aria-selected="false" data-filter="pwa">PWA</button>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card reveal-up" data-tags="ui,landing">
+              <div class="card__media"></div>
+              <div class="card__body">
+                <h3 class="card__title">Project One</h3>
+                <p class="card__text">Responsive landing page with modern animations and semantic HTML.</p>
+                <div class="card__actions">
+                  <a href="#" class="btn btn--sm" aria-label="Live demo for Project One">Live</a>
+                  <a href="#" class="btn btn--sm btn--ghost" aria-label="Source code for Project One">Code</a>
+                </div>
+                <ul class="tags"><li class="chip">UI</li><li class="chip">Landing</li></ul>
+              </div>
+            </article>
+
+            <article class="card reveal-up" data-tags="webapp,dashboard">
+              <div class="card__media"></div>
+              <div class="card__body">
+                <h3 class="card__title">Project Two</h3>
+                <p class="card__text">SPA dashboard featuring charts, routing, and dark mode support.</p>
+                <div class="card__actions">
+                  <a href="#" class="btn btn--sm" aria-label="Live demo for Project Two">Live</a>
+                  <a href="#" class="btn btn--sm btn--ghost" aria-label="Source code for Project Two">Code</a>
+                </div>
+                <ul class="tags"><li class="chip">WebApp</li><li class="chip">Dashboard</li></ul>
+              </div>
+            </article>
+
+            <article class="card reveal-up" data-tags="pwa,offline">
+              <div class="card__media"></div>
+              <div class="card__body">
+                <h3 class="card__title">Project Three</h3>
+                <p class="card__text">PWA with offline support and installation prompt for mobile users.</p>
+                <div class="card__actions">
+                  <a href="#" class="btn btn--sm" aria-label="Live demo for Project Three">Live</a>
+                  <a href="#" class="btn btn--sm btn--ghost" aria-label="Source code for Project Three">Code</a>
+                </div>
+                <ul class="tags"><li class="chip">PWA</li><li class="chip">Offline</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="resume" class="section section--alt" aria-labelledby="resume-title">
+        <div class="container">
+          <h2 id="resume-title" class="section__title reveal-up">Resume</h2>
+          <p class="section__text reveal-up">Download my latest resume below.</p>
+          <div class="reveal-up">
+            <a class="btn btn--primary" href="resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" class="section__title reveal-up">Contact</h2>
+          <form class="contact" id="contactForm" novalidate>
+            <div class="grid grid--2">
+              <label class="field reveal-up">
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+                <small class="error"></small>
+              </label>
+              <label class="field reveal-up">
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+                <small class="error"></small>
+              </label>
+            </div>
+            <label class="field reveal-up">
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+              <small class="error"></small>
+            </label>
+            <div class="reveal-up">
+              <button type="submit" class="btn btn--primary">Send Message</button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Manish Kumar. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
